@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TecnoFácil — Trucos, Apps y Guías de Tecnología para Principiantes</title>
+  <meta name="description" content="Guías sencillas de móvil, apps e inteligencia artificial para principiantes.">
+  <meta name="author" content="TecnoFácil">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo="> 
+  <style>
+    :root{--max:1100px;--gap:16px;font-family:Inter,system-ui,Arial,sans-serif;color:#0b1b2b}
+    *{box-sizing:border-box}
+    body{margin:0;background:#f6f8fb;color:var(--color,#0b1b2b);line-height:1.5}
+    .container{max-width:var(--max);margin:0 auto;padding:20px}
+    header{background:#fff;border-bottom:1px solid #e6e9ee}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+    h1{margin:0;font-size:20px}
+    nav a{margin-left:12px;text-decoration:none;color:#0b63d6}
+    .hero{padding:28px 0}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:24px}
+    .card{background:#fff;padding:16px;border-radius:10px;border:1px solid #eee}
+    .posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .post a{color:#0b1b2b;text-decoration:none}
+    footer{padding:20px 0;text-align:center;color:#666;margin-top:20px}
+    .small{font-size:14px;color:#666}
+    /* responsive */
+    @media (max-width:900px){.grid{grid-template-columns:1fr}nav{display:none}}
+    /* simple form */
+    input,textarea{width:100%;padding:8px;margin-top:6px;border:1px solid #ddd;border-radius:6px}
+    button{background:#0b63d6;color:#fff;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}
+    /* anchor-pages */
+    section{padding:14px 0}
+    .hidden{display:none}
+    .tag{display:inline-block;padding:6px 8px;background:#eef5ff;border-radius:6px;margin-right:6px;font-size:13px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1><a href="#home" aria-label="Ir a inicio">TecnoFácil</a></h1>
+      <nav aria-label="Navegación principal">
+        <a href="#home">Inicio</a>
+        <a href="#blog">Blog</a>
+        <a href="#ia">IA</a>
+        <a href="#about">Sobre</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME -->
+    <section id="home">
+      <div class="hero card">
+        <h2>Tecnología sencilla para gente normal</h2>
+        <p class="small">Guías, trucos y apps para sacar el máximo partido a tu móvil y a la inteligencia artificial — explicado paso a paso.</p>
+      </div>
+
+      <div class="grid">
+        <div>
+          <section class="card" aria-labelledby="ultimos">
+            <h3 id="ultimos">Últimos artículos</h3>
+            <div class="posts" id="posts-list">
+              <!-- posts inserted by JS -->
+            </div>
+          </section>
+
+          <section class="card" id="featured">
+            <h3>Artículo destacado</h3>
+            <article>
+              <h4><a href="#article-chatgpt">Cómo usar ChatGPT desde el móvil paso a paso</a></h4>
+              <p class="small">Guía práctica y actualizada para usar ChatGPT en Android e iPhone.</p>
+            </article>
+          </section>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h4>Categorías</h4>
+            <div class="small">
+              <span class="tag">Android</span>
+              <span class="tag">iPhone</span>
+              <span class="tag">Apps</span>
+              <span class="tag">Inteligencia Artificial</span>
+              <span class="tag">Trucos</span>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h4>Suscríbete</h4>
+            <p class="small">Recibe una guía útil cada semana.</p>
+            <form id="subscribe-form" onsubmit="event.preventDefault();alert('Gracias — suscripción simulada')">
+              <input aria-label="email" id="email" placeholder="tu@email.com" required>
+              <button type="submit">Suscribirme</button>
+            </form>
+          </div>
+
+        </aside>
+      </div>
+    </section>
+
+    <!-- BLOG LIST -->
+    <section id="blog" class="hidden card">
+      <h2>Blog</h2>
+      <div id="blog-list"></div>
+    </section>
+
+    <!-- IA SECTION (article) -->
+    <section id="ia" class="card hidden">
+      <h2>Inteligencia Artificial</h2>
+      <article id="article-chatgpt">
+        <h3>Cómo usar ChatGPT desde el móvil paso a paso [Guía 2025]</h3>
+        <p class="small">Aprende a usar ChatGPT en Android e iPhone, ejemplos prácticos y consejos para sacar más provecho.</p>
+
+        <h4>¿Qué es ChatGPT y para qué sirve?</h4>
+        <p>ChatGPT es una inteligencia artificial que responde preguntas, redacta textos, resume documentos y ayuda con tareas. Es útil para estudiantes, creadores y cualquiera que quiera ahorrar tiempo.</p>
+
+        <h4>Usar ChatGPT en Android</h4>
+        <ol>
+          <li>Abre Google Play.</li>
+          <li>Busca "ChatGPT" o "OpenAI" y descarga la app oficial.</li>
+          <li>Regístrate con tu cuenta de correo.</li>
+          <li>Empieza a escribir preguntas y prompts claros.</li>
+        </ol>
+
+        <h4>Usar ChatGPT en iPhone</h4>
+        <ol>
+          <li>Abre la App Store.</li>
+          <li>Busca "ChatGPT" y descarga la app oficial de OpenAI.</li>
+          <li>Inicia sesión y prueba con preguntas simples.</li>
+        </ol>
+
+        <h4>Consejos prácticos</h4>
+        <ul>
+          <li>Sé concreto: pide pasos o ejemplos.</li>
+          <li>Revisa siempre las respuestas antes de usarlas en trabajos.</li>
+          <li>No compartas datos personales sensibles.</li>
+        </ul>
+
+        <h4>Conclusión</h4>
+        <p class="small">ChatGPT en el móvil es una herramienta poderosa cuando se usa correctamente. Prueba los ejemplos y adapta los prompts a tus necesidades.</p>
+      </article>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="card hidden">
+      <h2>Quiénes somos</h2>
+      <p class="small">TecnoFácil explica tecnología de forma sencilla. Contenido creado por jóvenes para jóvenes. No es asesoramiento profesional.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card hidden" aria-labelledby="contacto">
+      <h2 id="contacto">Contacto</h2>
+      <p class="small">Escríbenos a <a href="mailto:contacto@tecnofacil.com">contacto@tecnofacil.com</a></p>
+      <form onsubmit="event.preventDefault();alert('Mensaje enviado (simulado)')">
+        <label class="small">Tu nombre</label>
+        <input required>
+        <label class="small">Tu correo</label>
+        <input required>
+        <label class="small">Mensaje</label>
+        <textarea rows="4" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <!-- PRIVACY + LEGAL -->
+    <section id="privacy" class="card hidden">
+      <h2>Política de Privacidad (resumen)</h2>
+      <p class="small">TecnoFácil utiliza cookies y servicios de terceros (por ejemplo, Google Analytics y Google AdSense). No compartimos datos personales sin consentimiento.</p>
+    </section>
+
+  </main>
+
+  <footer class="container footer">
+    <div class="small">&copy; 2025 TecnoFácil — Hecho para aprender tecnología sin complicaciones</div>
+  </footer>
+
+  <script>
+    // Simple client-side routing by hash
+    const sections = ['home','blog','ia','about','contact','privacy'];
+    function show(hash){
+      const id = (hash||'home').replace('#','');
+      sections.forEach(s=>{
+        const el=document.getElementById(s);
+        if(!el) return;
+        el.classList.toggle('hidden', s!==id);
+      });
+      // scroll to top
+      window.scrollTo(0,0);
+    }
+    window.addEventListener('hashchange', ()=>show(location.hash));
+    if(!location.hash) location.hash='home';
+    show(location.hash);
+
+    // Sample posts data (to be edited later)
+    const posts = [
+      {title:'Cómo usar ChatGPT desde el móvil paso a paso',slug:'chatgpt-movil',cat:'IA'},
+      {title:'Mejores apps de IA gratis para estudiantes',slug:'apps-ia',cat:'Apps'},
+      {title:'Cómo liberar espacio en Android sin borrar fotos',slug:'liberar-android',cat:'Android'},
+      {title:'Cómo pasar fotos de iPhone a Android',slug:'pasar-fotos',cat:'iPhone'}
+    ];
+
+    const postsList = document.getElementById('posts-list');
+    posts.forEach(p=>{
+      const div=document.createElement('div');div.className='post';
+      div.innerHTML = `<a href="#article-${p.slug}"><strong>${p.title}</strong></a><p class="small">Categoría: ${p.cat}</p>`;
+      postsList.appendChild(div);
+      // create article anchor (simple)
+      const art = document.createElement('section'); art.id = `article-${p.slug}`; art.className='card hidden';
+      art.innerHTML = `<h3>${p.title}</h3><p class="small">Artículo de ejemplo. Rellena con tu contenido original.</p><p><a href="#home">Volver</a></p>`;
+      document.querySelector('main').appendChild(art);
+    });
+
+    // Simple: if URL contains #article-..., show it
+    window.addEventListener('hashchange', ()=>{
+      const h=location.hash;
+      if(h.startsWith('#article-')){
+        // hide main visible sections
+        document.querySelectorAll('main > section').forEach(s=>s.classList.add('hidden'));
+        const a = document.querySelector(h);
+        if(a) a.classList.remove('hidden');
+      }
+    });
+
+    // Accessibility: focus management
+    window.addEventListener('hashchange', ()=>{
+      const id = location.hash.replace('#','');
+      const el = document.getElementById(id);
+      if(el) el.setAttribute('tabindex','-1'), el.focus();
+    });
+  </script>
+
+  <!-- Placeholder para Google AdSense (NO ACTIVAR hasta tener cuenta aprobada) -->
+  <!--
+  <script data-ad-client="ca-pub-XXXXXXXXXXXX" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+  -->
+
+</body>
+</html>
